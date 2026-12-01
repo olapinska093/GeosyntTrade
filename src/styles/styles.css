@@ -290,7 +290,7 @@ p { margin: 0 0 var(--space-2); }
 .ds-form label { color: var(--color-on-dark); }
 
 /* ---------- Nagłówek sekcji (SectionHeader) ---------- */
-.sec-header { margin-bottom: var(--space-4); }
+.sec-header { margin-bottom: var(--space-4); max-width: 560px; }
 .sec-header-top { display: flex; align-items: center; gap: 24px; margin-bottom: 4px; }
 .sec-header-kicker {
   font-family: var(--font-heading); font-weight: var(--font-weight-bold); font-size: 1.1rem;
