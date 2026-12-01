@@ -26,7 +26,12 @@ export default function Header() {
 
         <nav id="nav" className={`main-nav${open ? ' open' : ''}`} aria-label="Główna nawigacja">
           {nav.map((item) => (
-            <Link key={item.label} to={item.to} onClick={() => setOpen(false)}>
+            <Link
+              key={item.label}
+              to={item.to}
+              className={item.label === 'Kontakt' ? 'nav-cta' : undefined}
+              onClick={() => setOpen(false)}
+            >
               {item.label}
             </Link>
           ))}
