@@ -10,6 +10,8 @@
 //   description – krótki opis, kiedy go używać
 //   render      – funkcja zwracająca podgląd (JSX)
 
+import SectionHeader from '../components/SectionHeader.jsx'
+
 export const colors = [
   { name: 'color-dark', hex: '#151b20', use: 'Hero, stopka, pasek cookies' },
   { name: 'color-navy', hex: '#2c2e43', use: 'Nagłówki sekcji, tło formularza' },
@@ -72,6 +74,14 @@ export const elements = [
         <h2 className="section-title">Oferta</h2>
       </header>
     ),
+  },
+  {
+    id: 'sec-header',
+    title: 'Nagłówek sekcji z linią (SectionHeader)',
+    group: 'Nagłówki',
+    classes: '.sec-header, .sec-header-kicker, .sec-header-line, .sec-header-title',
+    description: 'Reużywalny komponent: podtytuł z zieloną linią w prawo i duży tytuł pod spodem. Użycie: <SectionHeader kicker=… title=… />.',
+    render: () => <SectionHeader kicker="Partner, któremu możesz zaufać" title="O firmie" />,
   },
   {
     id: 'lead',

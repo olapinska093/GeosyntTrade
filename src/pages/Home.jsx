@@ -1,4 +1,5 @@
 import Gallery from '../components/Gallery.jsx'
+import SectionHeader from '../components/SectionHeader.jsx'
 import { posts } from '../data/content.js'
 
 export default function Home() {
@@ -18,8 +19,7 @@ export default function Home() {
       <section id="o-firmie" className="section about">
         <div className="about-grid">
           <div className="about-text">
-            <p className="kicker">Partner, któremu możesz zaufać</p>
-            <h2 className="section-title left">O firmie</h2>
+            <SectionHeader kicker="Partner, któremu możesz zaufać" title="O firmie" />
             <p>Łączymy wieloletnie doświadczenie z najnowocześniejszymi technologiami, by zapewnić trwałe i niezawodne hydroizolacje oraz termoizolacje. Rozumiemy, że szczelność i efektywność energetyczna dachów, stropów czy zbiorników to fundament każdej inwestycji.</p>
             <p>Każde zlecenie traktujemy indywidualnie, zaczynając od dokładnej analizy, by dopasować rozwiązania do specyfiki obiektu. Precyzja, terminowość i dbałość o detale to nasze priorytety, co potwierdzają liczne realizacje.</p>
           </div>

@@ -288,3 +288,16 @@ p { margin: 0 0 var(--space-2); }
 .ds-posts { display: block; }
 .ds-form { background: var(--color-navy); padding: 20px; border-radius: var(--radius-md); }
 .ds-form label { color: var(--color-on-dark); }
+
+/* ---------- Nagłówek sekcji (SectionHeader) ---------- */
+.sec-header { margin-bottom: var(--space-4); }
+.sec-header-top { display: flex; align-items: center; gap: 24px; margin-bottom: 4px; }
+.sec-header-kicker {
+  font-family: var(--font-heading); font-weight: var(--font-weight-bold); font-size: 1.1rem;
+  color: var(--color-navy); margin: 0; white-space: nowrap;
+}
+.sec-header-line { flex: 1; height: 3px; background: var(--color-green-line); }
+.sec-header-title {
+  font-family: var(--font-heading); font-weight: var(--font-weight-bold); font-size: var(--text-section);
+  text-transform: uppercase; color: var(--color-navy); line-height: 1.05; margin: 0;
+}
