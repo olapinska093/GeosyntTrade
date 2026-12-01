@@ -11,6 +11,7 @@
 //   render      – funkcja zwracająca podgląd (JSX)
 
 import SectionHeader from '../components/SectionHeader.jsx'
+import PageHero from '../components/PageHero.jsx'
 
 export const colors = [
   { name: 'color-dark', hex: '#151b20', use: 'Hero, stopka, pasek cookies' },
@@ -82,6 +83,14 @@ export const elements = [
     classes: '.sec-header, .sec-header-kicker, .sec-header-line, .sec-header-title',
     description: 'Reużywalny komponent: podtytuł z zieloną linią w prawo i duży tytuł pod spodem. Użycie: <SectionHeader kicker=… title=… />.',
     render: () => <SectionHeader kicker="Partner, któremu możesz zaufać" title="O firmie" />,
+  },
+  {
+    id: 'page-hero',
+    title: 'Baner podstrony (PageHero)',
+    group: 'Nagłówki',
+    classes: '.page-hero, .page-hero-text, .page-hero-title, .page-hero-sub',
+    description: 'Reużywalny baner na górze podstrony: zdjęcie, siatka, zielony pasek i skośny dół. Logo i menu nakładają się na baner. Użycie jako pierwszy element strony: <PageHero title=… subtitle=… />.',
+    render: () => <PageHero title="Produkty" subtitle="Geomembrany, geowłókniny, membrany dachowe i systemy izolacji termicznej dla budownictwa lądowego i wodnego." />,
   },
   {
     id: 'lead',

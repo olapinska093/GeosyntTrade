@@ -29,8 +29,9 @@ p { margin: 0 0 var(--space-2); }
 }
 .header-inner {
   position: absolute; top: 40px; left: 0; right: 0; z-index: 2;
+  width: min(100%, calc(var(--container-max) + 200px)); margin: 0 auto;
   display: flex; align-items: center; justify-content: space-between;
-  padding: 0 56px;
+  padding: 0 var(--container-pad);
 }
 .brand img { width: 170px; height: auto; }
 .menu-toggle {
@@ -74,6 +75,40 @@ p { margin: 0 0 var(--space-2); }
 .hero-title {
   color: var(--color-on-dark); font-size: var(--text-hero); font-weight: var(--font-weight-bold);
   max-width: 22ch; margin: 0 0 40px; text-shadow: 0 2px 12px rgba(0,0,0,.35);
+}
+
+/* ---------- Baner podstrony (PageHero) ---------- */
+.page-hero {
+  position: relative; isolation: isolate;
+  min-height: clamp(380px, 46vw, 520px);
+  display: flex; align-items: center;
+  padding: 150px 0 120px;
+  color: var(--color-on-dark);
+  background:
+    repeating-linear-gradient(45deg, rgba(106,191,75,.07) 0 1px, transparent 1px 64px),
+    repeating-linear-gradient(-45deg, rgba(106,191,75,.07) 0 1px, transparent 1px 64px),
+    linear-gradient(90deg, rgba(21,27,32,.9) 0%, rgba(21,27,32,.6) 45%, rgba(21,27,32,.2) 100%),
+    var(--page-hero-img) center / cover no-repeat,
+    var(--color-dark);
+  /* Skośny dolny brzeg: po lewej pełna wysokość, po prawej wyżej */
+  clip-path: polygon(0 0, 100% 0, 100% 86%, 0 100%);
+}
+.page-hero-content { width: 100%; max-width: calc(var(--container-max) + 200px); margin: 0 auto; padding: 0 var(--container-pad); }
+.page-hero-text { border-left: 6px solid var(--color-green); padding-left: 28px; max-width: 760px; }
+.page-hero-title {
+  color: var(--color-on-dark); font-size: var(--text-hero); font-weight: var(--font-weight-bold);
+  line-height: var(--leading-heading); margin: 0 0 20px; text-shadow: 0 2px 12px rgba(0,0,0,.35);
+}
+.page-hero-sub {
+  color: var(--color-on-dark-muted); font-size: var(--text-lead); line-height: var(--leading-body);
+  margin: 0; max-width: 46ch;
+}
+/* Na stronie z banerem nagłówek (logo + menu) przezroczysty i nałożony na zdjęcie */
+body:has(main > .page-hero:first-child) .site-header { position: absolute; background: transparent; }
+/* Logo i menu w tym samym kontenerze co treść banera (ta sama szerokość i lewa krawędź) */
+body:has(main > .page-hero:first-child) .site-header-solid .header-inner {
+  position: absolute; top: 40px; height: auto;
+  left: 0; right: 0; margin: 0 auto; width: min(100%, calc(var(--container-max) + 200px)); padding: 0 var(--container-pad);
 }
 
 /* ---------- Przyciski ---------- */
@@ -223,7 +258,6 @@ p { margin: 0 0 var(--space-2); }
 /* Blog: 2 duże karty na górze, 3 mniejsze pod spodem; tytuł na ciemnym pasku, hover = biały pasek ze strzałką */
 .posts {
   display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; margin: 0 0 var(--space-4);
-  width: min(1330px, calc(100vw - 48px)); position: relative; left: 50%; transform: translateX(-50%);
 }
 .post { position: relative; display: block; overflow: hidden; text-decoration: none; grid-column: span 3; }
 .post:nth-child(n+3) { grid-column: span 2; }
@@ -256,7 +290,7 @@ p { margin: 0 0 var(--space-2); }
 
 /* Nagłówek na podstronach */
 .site-header-solid { position: sticky; background: var(--color-dark); }
-.site-header-solid .header-inner { position: static; padding: 0 40px; height: var(--header-h); }
+.site-header-solid .header-inner { position: static; width: min(100%, calc(var(--container-max) + 200px)); margin: 0 auto; padding: 0 var(--container-pad); height: var(--header-h); }
 .site-header-solid .brand img { width: 150px; }
 .contact-page { min-height: 70vh; padding-top: 72px; }
 .contact-page .section-title { font-size: var(--text-section); }
@@ -350,11 +384,14 @@ p { margin: 0 0 var(--space-2); }
   .header-inner { padding: 0 20px; top: 24px; }
   .brand img { width: 130px; }
   .hero { min-height: 100svh; padding: 0; }
+  .page-hero { min-height: 340px; padding: 130px 0 90px; }
+  .page-hero-text { padding-left: 18px; border-left-width: 4px; }
+  .page-hero-sub { font-size: 1rem; }
   .section { padding: var(--section-y-mobile) 0; }
   .tiles, .contact-grid { grid-template-columns: 1fr; }
   .offer-grid { grid-template-columns: 1fr; }
   .offer-tile { aspect-ratio: 4 / 3; }
-  .posts { grid-template-columns: 1fr; width: calc(100vw - 48px); }
+  .posts { grid-template-columns: 1fr; }
   .post, .post:nth-child(n+3) { grid-column: auto; }
   .post h3, .post:nth-child(n+3) h3 { left: 0; font-size: .95rem; padding: 14px 16px; }
   .post-strip, .post:nth-child(n+3) .post-strip { left: 0; }
@@ -406,3 +443,9 @@ p { margin: 0 0 var(--space-2); }
   font-family: var(--font-heading); font-weight: var(--font-weight-bold); font-size: var(--text-section);
   text-transform: uppercase; color: var(--color-navy); line-height: 1.05; margin: 0;
 }
+
+/* Podstrona Produkty */
+.products-grid { display: grid; grid-template-columns: 1fr; gap: 24px; margin-bottom: 48px; }
+@media (min-width: 720px) { .products-grid { grid-template-columns: repeat(2, 1fr); } }
+.product-card { border-left: 3px solid var(--color-green-line); padding: 8px 0 8px 20px; }
+.product-title { font-family: var(--font-heading); font-weight: var(--font-weight-bold); text-transform: uppercase; color: var(--color-navy); margin: 0 0 8px; }

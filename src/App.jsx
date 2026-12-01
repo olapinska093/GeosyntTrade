@@ -5,6 +5,7 @@ import Footer from './components/Footer.jsx'
 import CookieBar from './components/CookieBar.jsx'
 import Home from './pages/Home.jsx'
 import Contact from './pages/Contact.jsx'
+import Products from './pages/Products.jsx'
 import Privacy from './pages/Privacy.jsx'
 import DesignSystem from './pages/DesignSystem.jsx'
 
@@ -31,6 +32,7 @@ export default function App() {
       <main id="main">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/produkty" element={<Products />} />
           <Route path="/kontakt" element={<Contact />} />
           <Route path="/polityka-prywatnosci" element={<Privacy />} />
           <Route path="/design-system" element={<DesignSystem />} />
