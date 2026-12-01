@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | Geosynt Trade Białystok</title>
+  <meta name="description" content="Napisz do Geosynt Trade – geomembrany, geowłókniny, membrany dachowe i izolacje termiczne. Białystok.">
+  <link rel="canonical" href="https://geosynt-trade.pl/kontakt/">
+  <meta property="og:title" content="Kontakt | Geosynt Trade Białystok">
+  <meta property="og:url" content="https://geosynt-trade.pl/kontakt/">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header site-header-solid">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Geosynt Trade – strona główna">
+        <img src="assets/img/LogoOdwrocone-GeoSynt.png" alt="Geosynt Trade" width="170" height="67">
+      </a>
+      <a class="btn btn-small" href="index.html">Strona główna</a>
+    </div>
+  </header>
+
+  <main class="section contact-page">
+    <div class="container contact-grid">
+      <div>
+        <p class="kicker">Napisz do nas</p>
+        <h1 class="section-title left">Kontakt</h1>
+        <p class="contact-block">
+          <strong>GEOSYNT-TRADE Sp. z o.o.</strong><br>
+          ul. Legionowa 10/208<br>
+          15-099 Białystok
+        </p>
+        <p class="contact-block">
+          Tel. <a href="tel:+48539768977">+48 539 768 977</a><br>
+          E-mail <a href="mailto:biuro@geosynt-trade.pl">biuro@geosynt-trade.pl</a>
+        </p>
+      </div>
+
+      <form class="contact-form" action="#" method="post" onsubmit="event.preventDefault(); this.querySelector('.form-note').hidden = false; this.reset();">
+        <label>Imię i nazwisko
+          <input type="text" name="name" required autocomplete="name">
+        </label>
+        <label>E-mail
+          <input type="email" name="email" required autocomplete="email">
+        </label>
+        <label>Telefon
+          <input type="tel" name="phone" autocomplete="tel">
+        </label>
+        <label>Wiadomość
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <label class="checkbox">
+          <input type="checkbox" name="rodo" required>
+          <span>Wyrażam zgodę na kontakt w sprawie zapytania. Zapoznałem(-am) się z <a href="polityka-prywatnosci.html">polityką prywatności</a>.</span>
+        </label>
+        <button type="submit" class="btn">Wyślij</button>
+        <p class="form-note" hidden>Dziękujemy – wiadomość została wysłana.</p>
+      </form>
+    </div>
+  </main>
+</body>
+</html>
