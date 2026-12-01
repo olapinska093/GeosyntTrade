@@ -78,10 +78,10 @@ p { margin: 0 0 var(--space-2); }
 
 /* ---------- Przyciski ---------- */
 .btn {
-  display: inline-block; padding: 14px 30px; border-radius: var(--radius-pill);
+  display: inline-block; padding: 10px 26px; border-radius: var(--radius-pill);
   background: transparent; color: var(--color-on-dark);
-  font-family: var(--font-body); font-weight: var(--font-weight-semibold); font-size: 1rem;
-  text-transform: uppercase; letter-spacing: 1px; text-decoration: none;
+  font-family: var(--font-body); font-weight: var(--font-weight-bold); font-size: 1rem;
+  line-height: 1.2; text-transform: uppercase; letter-spacing: 0.5px; text-decoration: none;
   border: 2px solid var(--color-green); cursor: pointer;
   transition: background-color .2s, color .2s;
 }
