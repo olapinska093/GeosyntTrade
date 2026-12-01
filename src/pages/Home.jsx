@@ -15,17 +15,15 @@ export default function Home() {
       </section>
 
       {/* O FIRMIE */}
-      <section id="o-firmie" className="section">
-        <div className="container">
-          <header className="section-head">
+      <section id="o-firmie" className="section about">
+        <div className="about-grid">
+          <div className="about-text">
             <p className="kicker">Partner, któremu możesz zaufać</p>
-            <h2 className="section-title">O firmie</h2>
-          </header>
-          <div className="text-center">
-            <p className="lead">Łączymy wieloletnie doświadczenie z najnowocześniejszymi technologiami, by zapewnić trwałe i niezawodne hydroizolacje oraz termoizolacje. Rozumiemy, że szczelność i efektywność energetyczna dachów, stropów czy zbiorników to fundament każdej inwestycji.</p>
-            <p className="lead">Każde zlecenie traktujemy indywidualnie, zaczynając od dokładnej analizy, by dopasować rozwiązania do specyfiki obiektu. Precyzja, terminowość i dbałość o detale to nasze priorytety, co potwierdzają liczne realizacje.</p>
+            <h2 className="section-title left">O firmie</h2>
+            <p>Łączymy wieloletnie doświadczenie z najnowocześniejszymi technologiami, by zapewnić trwałe i niezawodne hydroizolacje oraz termoizolacje. Rozumiemy, że szczelność i efektywność energetyczna dachów, stropów czy zbiorników to fundament każdej inwestycji.</p>
+            <p>Każde zlecenie traktujemy indywidualnie, zaczynając od dokładnej analizy, by dopasować rozwiązania do specyfiki obiektu. Precyzja, terminowość i dbałość o detale to nasze priorytety, co potwierdzają liczne realizacje.</p>
           </div>
-          <img className="wide-photo" src="/assets/img/O-firmie1-1.jpg" alt="Geosynt Trade – zdjęcie firmy" loading="lazy" />
+          <img className="about-photo" src="/assets/img/Bez-nazwy-2-kopia.jpg" alt="Dach płaski – izolacja membraną" loading="lazy" />
         </div>
       </section>
 
