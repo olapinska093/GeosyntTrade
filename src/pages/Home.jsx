@@ -30,10 +30,7 @@ export default function Home() {
       {/* OFERTA */}
       <section id="oferta" className="section section-grey">
         <div className="container">
-          <header className="section-head">
-            <p className="kicker">Szeroki zakres rozwiązań</p>
-            <h2 className="section-title">Oferta</h2>
-          </header>
+          <SectionHeader kicker="Szeroki zakres rozwiązań" title="Oferta" />
           <div className="text-center">
             <p className="lead">W GEOSYNT-TRADE oferujemy kompleksowe rozwiązania w zakresie hydroizolacji i termoizolacji. Łączymy innowacyjne technologie z najnowszej generacji materiałami, takimi jak geomembrany i wysokiej jakości geowłókniny, a także efektywne izolacje termiczne.</p>
           </div>
@@ -58,10 +55,7 @@ export default function Home() {
       {/* REALIZACJE */}
       <section id="realizacje" className="section">
         <div className="container">
-          <header className="section-head">
-            <p className="kicker">Od autostrady po oczko wodne</p>
-            <h2 className="section-title">Realizacje</h2>
-          </header>
+          <SectionHeader kicker="Od autostrady po oczko wodne" title="Realizacje" />
           <p className="text-center muted">Kliknij na zdjęcie, aby je powiększyć i zobaczyć opis.</p>
           <Gallery />
         </div>
@@ -70,10 +64,7 @@ export default function Home() {
       {/* BLOG */}
       <section id="blog" className="section section-grey">
         <div className="container">
-          <header className="section-head">
-            <p className="kicker">Nowości i aktualne wydarzenia</p>
-            <h2 className="section-title">Blog</h2>
-          </header>
+          <SectionHeader kicker="Nowości i aktualne wydarzenia" title="Blog" />
           <div className="posts">
             {posts.map((post) => (
               <a key={post.href} className="post" href={post.href}>
