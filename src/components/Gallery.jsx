@@ -15,7 +15,7 @@ export default function Gallery() {
       <div className="gallery">
         {gallery.map((item) => (
           <button key={item.image} className="gallery-item" onClick={() => open(item)}>
-            <img src={item.image} alt={item.caption} loading="lazy" />
+            <img src={item.image} alt={item.caption} />
           </button>
         ))}
       </div>

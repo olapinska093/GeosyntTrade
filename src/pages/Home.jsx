@@ -23,7 +23,7 @@ export default function Home() {
             <p>Łączymy wieloletnie doświadczenie z najnowocześniejszymi technologiami, by zapewnić trwałe i niezawodne hydroizolacje oraz termoizolacje. Rozumiemy, że szczelność i efektywność energetyczna dachów, stropów czy zbiorników to fundament każdej inwestycji.</p>
             <p>Każde zlecenie traktujemy indywidualnie, zaczynając od dokładnej analizy, by dopasować rozwiązania do specyfiki obiektu. Precyzja, terminowość i dbałość o detale to nasze priorytety, co potwierdzają liczne realizacje.</p>
           </div>
-          <img className="about-photo" src="/assets/img/Bez-nazwy-2-kopia.jpg" alt="Dach płaski – izolacja membraną" loading="lazy" />
+          <img className="about-photo" src="/assets/img/Bez-nazwy-2-kopia.jpg" alt="Dach płaski – izolacja membraną" />
         </div>
       </section>
 
@@ -40,11 +40,11 @@ export default function Home() {
 
           <div className="tiles">
             <a className="tile" href="#oferta">
-              <img src="/assets/img/Bez-nazwy-2-kopia.jpg" alt="" loading="lazy" />
+              <img src="/assets/img/Bez-nazwy-2-kopia.jpg" alt="" />
               <span className="tile-label">Produkty</span>
             </a>
             <a className="tile" href="/kontakt">
-              <img src="/assets/img/Bez-nazwy-3-kopia.jpg" alt="" loading="lazy" />
+              <img src="/assets/img/Bez-nazwy-3-kopia.jpg" alt="" />
               <span className="tile-label">Doradztwo</span>
             </a>
           </div>
@@ -77,7 +77,7 @@ export default function Home() {
           <div className="posts">
             {posts.map((post) => (
               <a key={post.href} className="post" href={post.href}>
-                <img src={post.image} alt="" loading="lazy" />
+                <img src={post.image} alt="" />
                 <h3>{post.title}</h3>
               </a>
             ))}
