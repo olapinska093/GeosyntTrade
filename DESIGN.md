@@ -4,8 +4,8 @@ Cel: wygląd zgodny z obecną stroną geosynt-trade.pl (ciemny granat, zieleń a
 
 ## Zasady
 
-1. Wartości (kolory, odstępy, typografia, promienie) są tylko w `tokens.css`.
-2. `styles.css` używa wyłącznie zmiennych `var(--…)` – bez surowych kolorów.
+1. Wartości (kolory, odstępy, typografia, promienie) są tylko w `src/styles/tokens.css`.
+2. `src/styles/styles.css` używa wyłącznie zmiennych `var(--…)` – bez surowych kolorów.
 3. Nowe kolory dodajemy najpierw do tokenów, potem używamy ich w komponentach.
 
 ## Tokeny
@@ -33,4 +33,4 @@ Cel: wygląd zgodny z obecną stroną geosynt-trade.pl (ciemny granat, zieleń a
 
 ## Zmiana marki
 
-Żeby zmienić kolor akcentu, edytuj tylko `--color-green` i `--color-green-hover` w `tokens.css`.
+Żeby zmienić kolor akcentu, edytuj tylko `--color-green` i `--color-green-hover` w `src/styles/tokens.css`.

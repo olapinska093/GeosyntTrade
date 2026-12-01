@@ -13,14 +13,12 @@ npm run dev
 
 Strona będzie dostępna pod http://localhost:5173.
 
-Produkcja:
+Podgląd wersji produkcyjnej lokalnie:
 
 ```powershell
 npm run build
 npm run preview
 ```
-
-Wynik budowania trafia do `dist/`. To statyczne pliki, więc można je wrzucić na dowolny hosting.
 
 ## Struktura
 
@@ -38,5 +36,4 @@ Wynik budowania trafia do `dist/`. To statyczne pliki, więc można je wrzucić 
 - **Polityka prywatności** (`src/pages/Privacy.jsx`) to szablon do uzupełnienia i zatwierdzenia przez administratora danych.
 - **Zdjęcia blogowe** mają po 2–3 MB. Warto je zmniejszyć przed wdrożeniem.
 - **Przypisanie opisów do zdjęć** w realizacjach zrobiono po kolejności z oryginalnej strony. Warto to sprawdzić.
-- **Routing na hostingu:** adresy `/kontakt` i `/polityka-prywatnosci` wymagają przekierowania na `index.html` na serwerze (SPA fallback). Przy GitHub Pages, Netlify lub Cloudflare Pages to zwykle jedna opcja do włączenia.
 - **Blog** linkuje do wpisów na obecnej stronie. Po migracji zmień linki na lokalne podstrony.
