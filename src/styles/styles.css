@@ -28,9 +28,9 @@ p { margin: 0 0 var(--space-2); }
   height: var(--header-h);
 }
 .header-inner {
-  position: absolute; inset: 0; z-index: 2;
+  position: absolute; top: 40px; left: 0; right: 0; z-index: 2;
   display: flex; align-items: center; justify-content: space-between;
-  padding: 0 40px;
+  padding: 0 56px;
 }
 .brand img { width: 170px; height: auto; }
 .menu-toggle {
@@ -42,7 +42,7 @@ p { margin: 0 0 var(--space-2); }
 .burger { display: flex; flex-direction: column; gap: 5px; }
 .burger span { display: block; width: 24px; height: 2px; background: var(--color-on-dark); }
 /* Desktop: poziome menu, opuszczone od góry */
-.main-nav { display: flex; align-items: center; gap: 28px; margin-top: 40px; }
+.main-nav { display: flex; align-items: center; gap: 28px; }
 .main-nav a {
   color: var(--color-on-dark); text-decoration: none; font-weight: var(--font-weight-semibold);
   text-transform: uppercase; font-size: 1rem; letter-spacing: 1px; padding: 6px 0; line-height: 1.2;
@@ -234,8 +234,8 @@ p { margin: 0 0 var(--space-2); }
   /* Poniżej 1024px menu chowa się za przyciskiem */
   .menu-toggle { display: flex; }
   .main-nav {
-    display: none; margin-top: 0;
-    position: absolute; top: var(--header-h); left: 0; right: 0;
+    display: none;
+    position: absolute; top: 100%; left: 0; right: 0;
     flex-direction: column; align-items: stretch; gap: 0;
     background: var(--color-dark); border-top: 3px solid var(--color-green);
     padding: 8px 0;
@@ -246,7 +246,7 @@ p { margin: 0 0 var(--space-2); }
 }
 @media (max-width: 768px) {
   :root { --header-h: 72px; }
-  .header-inner { padding: 0 20px; }
+  .header-inner { padding: 0 20px; top: 24px; }
   .brand img { width: 130px; }
   .hero { min-height: 100svh; padding: 0; }
   .section { padding: var(--section-y-mobile) 0; }
