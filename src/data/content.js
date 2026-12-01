@@ -26,39 +26,18 @@ export const nav = [
   { label: 'Kontakt', to: '/kontakt' },
 ];
 
+// Realizacje: label = napis na zdjęciu, title/caption = tytuł i opis w podglądzie,
+// ratio = proporcje kadru w siatce (nierówne wymiary).
+// Przykładowe zdjęcia z picsum.photos (do podmiany na prawdziwe realizacje)
 export const gallery = [
-  {
-    image: '/assets/img/MEMBRANY-DACHOWE-riesvw6av6mgaoupjcl9a5icski44o0y4rcw4rda80.jpg',
-    caption: 'Realizacja zbiornika przeciwpożarowego przy galerii handlowej w Markach pod Warszawą – geomembrana PVC 1,5 mm.',
-  },
-  {
-    image: '/assets/img/MEMBRANY-DACHOWE-1-riessphzpe9gy9ha4z0rtyg4bk7c1ldp0zrnl03bb4.jpg',
-    caption: 'Izolacja płyty fundamentowej stacji paliw BP w Białymstoku z użyciem geomembrany PVC 1,0 mm.',
-  },
-  {
-    image: '/assets/img/MEMBRANY-DACHOWE-2-riest0s1zeowtl0wb3wanvlng6nqlymh2jlhcbml8g.jpg',
-    caption: 'Izolacja fundamentów budynków wielorodzinnych – Warszawa, Wilanów.',
-  },
-  {
-    image: '/assets/img/MEMBRANY-DACHOWE-3-riestc249f4cowkih8rthsr6kt456bv943fb3n5v5s.jpg',
-    caption: 'Realizacja placu składowego węgla kamiennego.',
-  },
-  {
-    image: '/assets/img/MEMBRANY-DACHOWE-4-riestmecclii8m5hsv8pr85941p6j00atilndoqj9c.jpg',
-    caption: 'Izolacja dachu hotelu w Płocku – zastosowano membranę PVC 1,5 mm.',
-  },
-  {
-    image: '/assets/img/MEMBRANY-DACHOWE-5-riestwqkfrwnsbqh4hpm0njbnaa7vo5cixrznqb7cw.jpg',
-    caption: 'Wykonanie pokrycia dachowego przy użyciu membrany PVC.',
-  },
-  {
-    image: '/assets/img/MEMBRANY-DACHOWE-6-riesu72siyatc1bgg46ia2xe6iv98cae8cybxrvvgg.jpg',
-    caption: 'Izolacja termiczna z wykorzystaniem płyt PIR dachu skośnego w domu jednorodzinnym.',
-  },
-  {
-    image: '/assets/img/MEMBRANY-DACHOWE-7-riet1j7fvecdygnslsco8q9x3spebaeywo9rsj08w0.jpg',
-    caption: 'Izolacja termiczna z wykorzystaniem płyt PIR przy izolacji ścian zewnętrznych budynku użytkowego.',
-  },
+  { label: 'Przykład', title: 'Przykład 1', ratio: '3 / 4', image: 'https://picsum.photos/seed/geosynt-1/800/1066', caption: 'Zdjęcie przykładowe 1.' },
+  { label: 'Przykład', title: 'Przykład 2', ratio: '1 / 1', image: 'https://picsum.photos/seed/geosynt-2/800/800', caption: 'Zdjęcie przykładowe 2.' },
+  { label: 'Przykład', title: 'Przykład 3', ratio: '4 / 5', image: 'https://picsum.photos/seed/geosynt-3/800/1000', caption: 'Zdjęcie przykładowe 3.' },
+  { label: 'Przykład', title: 'Przykład 4', ratio: '4 / 3', image: 'https://picsum.photos/seed/geosynt-4/1200/900', caption: 'Zdjęcie przykładowe 4.' },
+  { label: 'Przykład', title: 'Przykład 5', ratio: '1 / 1', image: 'https://picsum.photos/seed/geosynt-5/800/800', caption: 'Zdjęcie przykładowe 5.' },
+  { label: 'Przykład', title: 'Przykład 6', ratio: '3 / 4', image: 'https://picsum.photos/seed/geosynt-6/800/1066', caption: 'Zdjęcie przykładowe 6.' },
+  { label: 'Przykład', title: 'Przykład 7', ratio: '4 / 5', image: 'https://picsum.photos/seed/geosynt-7/800/1000', caption: 'Zdjęcie przykładowe 7.' },
+  { label: 'Przykład', title: 'Przykład 8', ratio: '1 / 1', image: 'https://picsum.photos/seed/geosynt-8/800/800', caption: 'Zdjęcie przykładowe 8.' },
 ];
 
 export const posts = [

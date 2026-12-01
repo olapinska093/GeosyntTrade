@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { FaFacebookF, FaInstagram, FaLinkedinIn } from 'react-icons/fa6'
 import { company, footerCompany, footerOffer } from '../data/content.js'
 
 export default function Footer() {
@@ -11,9 +12,9 @@ export default function Footer() {
             <h4 className="footer-tagline">Materiały, którym ufają specjaliści</h4>
             <p>Dostarczamy geomembrany, geowłókniny, membrany dachowe i systemy izolacji termicznej do inwestycji w budownictwie lądowym i wodnym.</p>
             <div className="socials">
-              <a href={company.social.linkedin} aria-label="LinkedIn">in</a>
-              <a href={company.social.instagram} aria-label="Instagram">ig</a>
-              <a href={company.social.facebook} aria-label="Facebook">f</a>
+              <a href={company.social.linkedin} aria-label="LinkedIn"><FaLinkedinIn /></a>
+              <a href={company.social.instagram} aria-label="Instagram"><FaInstagram /></a>
+              <a href={company.social.facebook} aria-label="Facebook"><FaFacebookF /></a>
             </div>
           </div>
 

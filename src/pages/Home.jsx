@@ -29,25 +29,20 @@ export default function Home() {
 
       {/* OFERTA */}
       <section id="oferta" className="section section-grey">
-        <div className="container">
-          <SectionHeader kicker="Szeroki zakres rozwiązań" title="Oferta" />
-          <div className="text-center">
-            <p className="lead">W GEOSYNT-TRADE oferujemy kompleksowe rozwiązania w zakresie hydroizolacji i termoizolacji. Łączymy innowacyjne technologie z najnowszej generacji materiałami, takimi jak geomembrany i wysokiej jakości geowłókniny, a także efektywne izolacje termiczne.</p>
+        <div className="offer-grid">
+          <div className="offer-text">
+            <SectionHeader kicker="Szeroki zakres rozwiązań" title="Oferta" />
+            <p>W GEOSYNT-TRADE oferujemy kompleksowe rozwiązania w zakresie hydroizolacji i termoizolacji. Łączymy innowacyjne technologie z najnowszej generacji materiałami, takimi jak geomembrany i wysokiej jakości geowłókniny, a także efektywne izolacje termiczne.</p>
+            <p>Zapewniamy również profesjonalne doradztwo techniczne, pomagając w optymalnym doborze systemów i materiałów, aby każda inwestycja była trwale zabezpieczona i maksymalnie efektywna. Z nami zyskujesz pewność solidnego wykonawstwa i fachowego wsparcia na każdym etapie projektu.</p>
           </div>
 
-          <div className="tiles">
-            <a className="tile" href="#oferta">
-              <img src="/assets/img/Bez-nazwy-2-kopia.jpg" alt="" />
-              <span className="tile-label">Produkty</span>
-            </a>
-            <a className="tile" href="/kontakt">
-              <img src="/assets/img/Bez-nazwy-3-kopia.jpg" alt="" />
-              <span className="tile-label">Doradztwo</span>
-            </a>
+          <div className="offer-tile">
+            <img src="/assets/img/Bez-nazwy-2-kopia.jpg" alt="" />
+            <a className="btn offer-btn" href="#oferta">Produkty</a>
           </div>
-
-          <div className="text-center">
-            <p className="lead">Zapewniamy również profesjonalne doradztwo techniczne, pomagając w optymalnym doborze systemów i materiałów, aby każda inwestycja była trwale zabezpieczona i maksymalnie efektywna.</p>
+          <div className="offer-tile">
+            <img src="/assets/img/Bez-nazwy-3-kopia.jpg" alt="" />
+            <a className="btn offer-btn" href="/kontakt">Doradztwo</a>
           </div>
         </div>
       </section>
@@ -70,6 +65,11 @@ export default function Home() {
               <a key={post.href} className="post" href={post.href}>
                 <img src={post.image} alt="" />
                 <h3>{post.title}</h3>
+                <span className="post-strip" aria-hidden="true">
+                  <svg viewBox="0 0 52 16" width="52" height="16">
+                    <path pathLength="1" d="M0 8h50M43 1l7 7-7 7" />
+                  </svg>
+                </span>
               </a>
             ))}
           </div>
