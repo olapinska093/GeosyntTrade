@@ -1,46 +1,46 @@
 /*
  * Geosynt Trade – design tokens
  * Źródło wartości: obecna strona geosynt-trade.pl (motyw GeneratePress + Elementor).
- * Zmieniaj kolory i odstępy TYLKO tutaj; reszta stylów używa tych zmiennych.
+ * Zmieniaj kolory, czcionki i odstępy TYLKO tutaj; styles.css używa wyłącznie tych zmiennych.
  */
 :root {
   /* Kolory marki */
-  --color-dark: #151b20;        /* tło hero, nagłówek, stopka */
-  --color-dark-2: #2c2e43;      /* granatowy – pasek górny z obecnej strony */
-  --color-green: #6abf4b;       /* akcent: linie, obwódki, przyciski */
-  --color-green-hover: #5aa83f; /* hover / tekst akcentowy na jasnym tle */
-  --color-accent: #482d70;      /* fiolet z obecnego motywu (rezerwa) */
-  --color-accent-2: #192b80;    /* niebieski linków z obecnego motywu (rezerwa) */
+  --color-dark: #151b20;          /* hero, stopka, pasek cookies */
+  --color-navy: #2c2e43;          /* granat – nagłówki sekcji (granatowy z obecnej strony) */
+  --color-green: #6abf4b;         /* akcent: linie w hero, obwódki przycisków */
+  --color-green-line: #3cb53c;    /* zielone linie pod nagłówkami sekcji */
+  --color-green-hover: #5aa83f;
 
   /* Tekst i tła */
-  --color-text: #1f2430;
-  --color-heading: #151b20;
+  --color-text: #3a3f4b;
+  --color-heading: #2c2e43;
   --color-muted: #5b6270;
-  --color-bg: #ffffff;
-  --color-bg-alt: #f2f5fa;
-  --color-border: #d8dee8;
-  --color-on-dark: #ffffff;
-  --color-on-dark-muted: rgba(255, 255, 255, 0.82);
   --color-white: #ffffff;
+  --color-bg: #ffffff;
+  --color-bg-grey: #ededed;       /* jasnoszare sekcje (oferta, blog) */
+  --color-border: #d8dee8;
   --color-input-border: #c9d1dc;
+  --color-on-dark: #ffffff;
+  --color-on-dark-muted: rgba(255, 255, 255, 0.85);
   --color-placeholder-from: #dfe6ee;
   --color-placeholder-to: #c9d4e0;
 
-  /* Typografia (obecna strona używa Montserrat) */
-  --font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  /* Typografia */
+  --font-body: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Nunito", "Montserrat", system-ui, sans-serif;
   --font-weight-regular: 400;
+  --font-weight-medium: 500;
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
   --text-xs: 0.8rem;
   --text-sm: 0.9rem;
   --text-base: 1rem;
-  --text-lg: 1.15rem;
+  --text-lead: 1.15rem;
   --text-h3: 1.25rem;
-  --text-h2: clamp(1.6rem, 3vw, 2.2rem);
-  --text-h1: clamp(2rem, 4.5vw, 3.4rem);
-  --leading-body: 1.6;
-  --leading-heading: 1.2;
-  --tracking-eyebrow: 2px;
+  --text-section: clamp(2rem, 4vw, 2.8rem);
+  --text-hero: clamp(2.2rem, 4.6vw, 3.6rem);
+  --leading-body: 1.7;
+  --leading-heading: 1.15;
 
   /* Odstępy */
   --space-1: 8px;
@@ -54,11 +54,10 @@
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-pill: 999px;
-  --shadow-card: 0 4px 18px rgba(21, 27, 32, 0.06);
-  --border-accent: 4px solid var(--color-green);
+  --shadow-card: 0 4px 18px rgba(21, 27, 32, 0.08);
 
   /* Układ */
   --container-max: 1200px;
   --container-pad: 24px;
-  --header-h: 72px;
+  --header-h: 84px;
 }
