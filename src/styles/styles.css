@@ -41,8 +41,8 @@ p { margin: 0 0 var(--space-2); }
 }
 .burger { display: flex; flex-direction: column; gap: 5px; }
 .burger span { display: block; width: 24px; height: 2px; background: var(--color-on-dark); }
-/* Desktop: poziome menu */
-.main-nav { display: flex; align-items: center; gap: 28px; }
+/* Desktop: poziome menu, opuszczone od góry */
+.main-nav { display: flex; align-items: center; gap: 28px; margin-top: 40px; }
 .main-nav a {
   color: var(--color-on-dark); text-decoration: none; font-weight: var(--font-weight-semibold);
   text-transform: uppercase; font-size: 1rem; letter-spacing: 1px; padding: 6px 0; line-height: 1.2;
@@ -62,10 +62,10 @@ p { margin: 0 0 var(--space-2); }
     linear-gradient(90deg, rgba(21,27,32,.55) 0%, rgba(21,27,32,.25) 60%, rgba(21,27,32,.15) 100%),
     url("/assets/img/95859870_m_normal_none.jpg") center / cover no-repeat,
     var(--color-dark);
-  padding: 220px 0 80px;
+  padding: 0;
   border-bottom: 4px solid var(--color-green);
 }
-.hero-content { width: 100%; max-width: var(--container-max); margin: 80px auto 0; padding: 0 var(--container-pad); }
+.hero-content { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 var(--container-pad); }
 .hero-kicker {
   font-family: var(--font-body); text-transform: uppercase; letter-spacing: 4px;
   font-size: 1rem; font-weight: var(--font-weight-semibold); color: var(--color-on-dark); margin: 0;
@@ -234,7 +234,7 @@ p { margin: 0 0 var(--space-2); }
   /* Poniżej 1024px menu chowa się za przyciskiem */
   .menu-toggle { display: flex; }
   .main-nav {
-    display: none;
+    display: none; margin-top: 0;
     position: absolute; top: var(--header-h); left: 0; right: 0;
     flex-direction: column; align-items: stretch; gap: 0;
     background: var(--color-dark); border-top: 3px solid var(--color-green);
@@ -248,7 +248,7 @@ p { margin: 0 0 var(--space-2); }
   :root { --header-h: 72px; }
   .header-inner { padding: 0 20px; }
   .brand img { width: 130px; }
-  .hero { min-height: 100svh; padding: 160px 0 70px; }
+  .hero { min-height: 100svh; padding: 0; }
   .section { padding: var(--section-y-mobile) 0; }
   .tiles, .contact-grid { grid-template-columns: 1fr; }
   .post h3 { font-size: .9rem; padding: 36px 14px 12px; }
