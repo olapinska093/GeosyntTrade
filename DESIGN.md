@@ -34,3 +34,11 @@ Cel: wygląd zgodny z obecną stroną geosynt-trade.pl (ciemny granat, zieleń a
 ## Zmiana marki
 
 Żeby zmienić kolor akcentu, edytuj tylko `--color-green` i `--color-green-hover` w `src/styles/tokens.css`.
+
+## Strona design systemu
+
+Żywy katalog elementów jest pod adresem `/design-system` (lokalnie: http://localhost:5173/design-system).
+
+- Elementy są zdefiniowane w `src/design-system/elements.jsx` w tablicy `elements`.
+- Nowy element = nowy wpis w tej tablicy (`id`, `title`, `group`, `classes`, `description`, `render`). Pojawi się na stronie z podglądem.
+- Kolory wyświetlane na stronie są w tablicy `colors` w tym samym pliku. Trzeba je zsynchronizować z `src/styles/tokens.css`.
