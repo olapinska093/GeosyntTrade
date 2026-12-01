@@ -61,7 +61,7 @@ p { margin: 0 0 var(--space-2); }
   text-align: center; color: var(--color-on-dark);
   background:
     linear-gradient(rgba(21,27,32,.35), rgba(21,27,32,.55)),
-    url("assets/img/95859870_m_normal_none.jpg") center / cover no-repeat,
+    url("/assets/img/95859870_m_normal_none.jpg") center / cover no-repeat,
     var(--color-dark);
   padding: 160px 24px 120px;
   border-bottom: 4px solid var(--color-green);
