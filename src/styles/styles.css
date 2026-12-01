@@ -65,7 +65,7 @@ p { margin: 0 0 var(--space-2); }
   padding: 220px 0 80px;
   border-bottom: 4px solid var(--color-green);
 }
-.hero-content { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 var(--container-pad); }
+.hero-content { width: 100%; max-width: var(--container-max); margin: 80px auto 0; padding: 0 var(--container-pad); }
 .hero-kicker {
   font-family: var(--font-body); text-transform: uppercase; letter-spacing: 4px;
   font-size: 1rem; font-weight: var(--font-weight-semibold); color: var(--color-on-dark); margin: 0;
