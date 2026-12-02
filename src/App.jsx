@@ -8,7 +8,11 @@ import Contact from './pages/Contact.jsx'
 import Products from './pages/Products.jsx'
 import Consulting from './pages/Consulting.jsx'
 import Privacy from './pages/Privacy.jsx'
+import Blog from './pages/Blog.jsx'
+import Projects from './pages/Projects.jsx'
+import BlogPost from './pages/BlogPost.jsx'
 import DesignSystem from './pages/DesignSystem.jsx'
+import Admin from './pages/Admin.jsx'
 
 // Przewijanie do sekcji po kliknięciu linku z #hash (np. /#oferta)
 function ScrollToHash() {
@@ -25,6 +29,11 @@ function ScrollToHash() {
 }
 
 export default function App() {
+  const { pathname } = useLocation()
+
+  // Panel administratora ma własny układ, bez menu i stopki strony
+  if (pathname.startsWith('/geosynt-admin')) return <Admin />
+
   return (
     <>
       <ScrollToHash />
@@ -34,8 +43,11 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/produkty" element={<Products />} />
-          <Route path="/doradztwo" element={<Consulting />} />
+          <Route path="/wykonawstwo" element={<Consulting />} />
           <Route path="/kontakt" element={<Contact />} />
+          <Route path="/realizacje" element={<Projects />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/polityka-prywatnosci" element={<Privacy />} />
           <Route path="/design-system" element={<DesignSystem />} />
           <Route path="*" element={<Home />} />

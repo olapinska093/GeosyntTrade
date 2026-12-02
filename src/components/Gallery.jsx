@@ -11,13 +11,13 @@ const slide = {
 }
 
 // Siatka zdjęć o nierównych wymiarach z etykietami; klik otwiera podgląd z nawigacją.
-export default function Gallery() {
+export default function Gallery({ items = gallery }) {
   const dialogRef = useRef(null)
   const [index, setIndex] = useState(0)
   const [isOpen, setIsOpen] = useState(false)
   const [direction, setDirection] = useState(1)
-  const count = gallery.length
-  const item = gallery[index]
+  const count = items.length
+  const item = items[index]
 
   const open = (i) => {
     setIndex(i)
@@ -42,9 +42,9 @@ export default function Gallery() {
   return (
     <>
       <div className="gallery-grid">
-        {gallery.map((g, i) => (
+        {items.map((g, i) => (
           <button
-            key={g.image}
+            key={g.id ?? g.image}
             className="gallery-item"
             onClick={() => open(i)}
             style={{ '--ratio': g.ratio }}

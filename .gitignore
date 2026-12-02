@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Panel admina: lokalna baza i wgrane zdjęcia, pliki env
+data/
+.env

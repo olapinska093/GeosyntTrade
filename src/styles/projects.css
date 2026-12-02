@@ -1,0 +1,16 @@
+/* Strona Realizacje: wstęp z nagłówkiem i opisem nad galerią */
+
+.projects-intro-grid {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: start;
+}
+.projects-intro-text p { margin: 0 0 16px; font-size: var(--text-base); line-height: 1.75; color: var(--color-text); }
+.projects-intro-text a { color: var(--color-green); font-weight: var(--font-weight-semibold); }
+
+/* Galeria tuż pod wstępem – bez drugiego, dużego odstępu z sekcji */
+.projects-intro { padding-bottom: 0; }
+.projects-gallery { padding-top: 24px; }
+.projects-gallery .gallery-grid { margin-top: 0; }
+
+@media (max-width: 800px) {
+  .projects-intro-grid { grid-template-columns: 1fr; gap: 28px; }
+}

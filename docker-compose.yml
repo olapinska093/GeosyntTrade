@@ -1,0 +1,13 @@
+services:
+  web:
+    build: .
+    image: geosynt-trade:latest
+    ports:
+      - "8081:3000"
+    environment:
+      # Hash hasła do panelu /geosynt-admin – ustaw w pliku .env (patrz .env.example)
+      ADMIN_PASSWORD_HASH: ${ADMIN_PASSWORD_HASH:?Ustaw ADMIN_PASSWORD_HASH w pliku .env (node server/hash-password.js)}
+    volumes:
+      # Baza SQLite i wgrane zdjęcia zostają na dysku po przebudowie kontenera
+      - ./data:/app/data
+    restart: unless-stopped

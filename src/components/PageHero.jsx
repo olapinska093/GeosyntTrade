@@ -7,6 +7,7 @@ export default function PageHero({
   title,
   subtitle,
   image = '/assets/img/95859870_m_normal_none.jpg',
+  children,
 }) {
   return (
     <section className="page-hero" style={{ '--page-hero-img': `url("${image}")` }}>
@@ -14,6 +15,7 @@ export default function PageHero({
         <div className="page-hero-text">
           <h1 className="page-hero-title">{title}</h1>
           {subtitle && <p className="page-hero-sub">{subtitle}</p>}
+          {children}
         </div>
       </div>
     </section>

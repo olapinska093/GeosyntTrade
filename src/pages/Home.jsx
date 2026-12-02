@@ -1,8 +1,12 @@
+import { Link } from 'react-router-dom'
 import Gallery from '../components/Gallery.jsx'
 import SectionHeader from '../components/SectionHeader.jsx'
 import { posts } from '../data/content.js'
+import { useFetch } from '../lib/useFetch.js'
 
 export default function Home() {
+  const { data: projects } = useFetch('/api/projects')
+
   return (
     <>
       {/* HERO */}
@@ -42,7 +46,7 @@ export default function Home() {
           </div>
           <div className="offer-tile">
             <img src="/assets/img/Bez-nazwy-3-kopia.jpg" alt="" />
-            <a className="btn offer-btn" href="/doradztwo">Doradztwo</a>
+            <a className="btn offer-btn" href="/wykonawstwo">Wykonawstwo</a>
           </div>
         </div>
       </section>
@@ -52,7 +56,10 @@ export default function Home() {
         <div className="container">
           <SectionHeader kicker="Od autostrady po oczko wodne" title="Realizacje" />
           <p className="text-center muted">Kliknij na zdjęcie, aby je powiększyć i zobaczyć opis.</p>
-          <Gallery />
+          <Gallery items={projects || []} />
+          <div className="text-center gallery-more">
+            <Link className="btn btn-dark" to="/realizacje">Zobacz więcej</Link>
+          </div>
         </div>
       </section>
 

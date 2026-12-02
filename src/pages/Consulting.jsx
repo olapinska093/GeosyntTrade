@@ -37,7 +37,7 @@ export default function Consulting() {
   return (
     <>
       <PageHero
-        title="Doradztwo"
+        title="Wykonawstwo"
         subtitle="Od doboru systemu po odbiór: wsparcie techniczne na każdym etapie inwestycji."
       />
 

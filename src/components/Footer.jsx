@@ -47,11 +47,11 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <div className="container">
+          <div className="container footer-bottom-inner">
             <p>
-              &copy; 2026 {company.name} · NIP {company.nip} · KRS {company.krs} ·{' '}
-              <Link to="/polityka-prywatnosci">Polityka prywatności</Link>
+              &copy; 2026 {company.name} · NIP {company.nip} · KRS {company.krs}
             </p>
+            <Link to="/polityka-prywatnosci" className="footer-privacy-link">Polityka prywatności</Link>
           </div>
         </div>
       </footer>

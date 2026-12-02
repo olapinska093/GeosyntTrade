@@ -1,0 +1,108 @@
+/* Strona kontakt: przyciski w banerze, dane działów, mapa województw. */
+
+.contact-hero-buttons { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 28px; }
+.contact-hero-buttons .btn { display: inline-flex; align-items: center; gap: 10px; }
+.contact-hero-buttons .btn svg { width: 16px; height: 16px; }
+
+/* Strona jest jasna: tekst kontaktu granatowy (globalna .contact-block jest pod ciemne tło) */
+.contact-page .contact-form .btn { color: var(--color-on-dark); width: 100%; justify-self: stretch; text-align: center; }
+.contact-page .contact-form .btn:hover { color: var(--color-dark); }
+.contact-page .contact-block { color: var(--color-navy); }
+.contact-page .contact-block a { color: var(--color-navy); }
+
+.contact-people { display: grid; gap: var(--space-3); margin: var(--space-4) 0 0; }
+.contact-person { display: grid; grid-template-columns: 170px 1fr; gap: var(--space-2); }
+.contact-person dt { font-weight: var(--font-weight-semibold); color: var(--color-green); }
+.contact-person dd { margin: 0; display: grid; gap: 2px; color: var(--color-navy); }
+.contact-person dd span { font-size: var(--text-sm); }
+.contact-person a { color: inherit; }
+
+.contact-follow { margin-top: var(--space-4); }
+.contact-follow .kicker { text-align: left; margin: 0; }
+.contact-follow .socials a { color: var(--color-navy); border-color: var(--color-green); }
+.contact-follow .socials a:hover { color: var(--color-dark); }
+
+.contact-page .contact-form-title {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-lg, 1.4rem);
+  color: var(--color-on-dark);
+}
+
+.contact-regions { background: #f4f6f8; }
+.contact-regions-intro { color: var(--color-navy); max-width: 620px; margin: 0 0 var(--space-4); }
+
+/* Pola formularza: komunikaty błędów pod polem */
+.contact-form .field { display: grid; gap: 6px; }
+.contact-form .field > label:not(.checkbox) { font-weight: var(--font-weight-semibold); font-size: var(--text-sm); color: var(--color-on-dark); }
+.contact-form input.is-invalid, .contact-form textarea.is-invalid { outline: 2px solid #ff8a80; outline-offset: 0; }
+.field-error {
+  color: #ff8a80; font-size: var(--text-sm); font-weight: var(--font-weight-semibold);
+  margin: 0; display: flex; align-items: center; gap: 6px;
+}
+.field-error::before { content: "!"; display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; background: #ff8a80; color: var(--color-navy); font-size: 11px; font-weight: 700; flex: 0 0 16px; }
+
+/* Własny checkbox zgody (ukryty natywny input + zielone pole) */
+.contact-form .checkbox { position: relative; cursor: pointer; align-items: flex-start; }
+.contact-form .checkbox-input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+.checkbox-box {
+  flex: 0 0 22px; width: 22px; height: 22px; margin-top: 2px;
+  border: 2px solid var(--color-green); border-radius: 6px; background: transparent;
+  display: grid; place-items: center; transition: background .15s ease;
+}
+/* Znacznik jako SVG w tle – idealnie wyśrodkowany w pudełku */
+.checkbox-input:checked + .checkbox-box {
+  background: var(--color-green)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.8 8.4l2.8 2.8 5.6-6.2' fill='none' stroke='%232c2e43' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    center / 14px 14px no-repeat;
+}
+.checkbox-input:focus-visible + .checkbox-box { outline: 2px solid var(--color-green); outline-offset: 2px; }
+.contact-form .checkbox a { color: var(--color-green); }
+.contact-form .checkbox > span:last-child { font-size: var(--text-sm); line-height: 1.5; }
+
+/* Mapa + panel handlowca */
+.poland-map-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 420px) 320px;
+  justify-content: center;
+  gap: 40px;
+  align-items: center;
+}
+.poland-map { width: 100%; max-width: 420px; height: auto; display: block; margin: 0 auto; }
+.voivodeship {
+  fill: var(--color-navy);
+  stroke: #ffffff;
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+  cursor: pointer;
+  transition: fill .18s ease;
+  outline: none;
+}
+.voivodeship:hover,
+.voivodeship:focus-visible,
+.voivodeship.is-active { fill: var(--color-green); }
+
+.region-card {
+  background: var(--color-navy);
+  color: var(--color-on-dark);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  border-left: 4px solid var(--color-green);
+  min-height: 200px;
+}
+.region-card p { margin: 0 0 8px; }
+.region-card a { color: var(--color-on-dark); }
+.region-card-kicker {
+  color: var(--color-green);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.region-card-title { margin: 4px 0 12px; font-size: 1.5rem; color: var(--color-on-dark); }
+.region-card-name { font-weight: var(--font-weight-semibold); font-size: 1.1rem; }
+.region-card-hint { color: var(--color-on-dark-muted); }
+
+@media (max-width: 900px) {
+  .poland-map-wrap { grid-template-columns: 1fr; }
+  .contact-person { grid-template-columns: 1fr; gap: 4px; }
+}
