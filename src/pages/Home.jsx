@@ -42,7 +42,7 @@ export default function Home() {
           </div>
           <div className="offer-tile">
             <img src="/assets/img/Bez-nazwy-3-kopia.jpg" alt="" />
-            <a className="btn offer-btn" href="/kontakt">Doradztwo</a>
+            <a className="btn offer-btn" href="/doradztwo">Doradztwo</a>
           </div>
         </div>
       </section>

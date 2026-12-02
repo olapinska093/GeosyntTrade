@@ -319,9 +319,10 @@ body:has(main > .page-hero:first-child) .site-header-solid .header-inner {
 /* ---------- Stopka ---------- */
 .site-footer { background: var(--color-dark); color: var(--color-on-dark-muted); font-size: var(--text-sm); }
 .footer-grid {
-  max-width: var(--container-max); margin: 0 auto; padding: 64px var(--container-pad) 48px;
+  max-width: calc(var(--container-max) + 200px); margin: 0 auto; padding: 64px var(--container-pad) 48px;
   display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 48px;
 }
+.footer-bottom .container { max-width: calc(var(--container-max) + 200px); }
 .footer-grid img { width: 170px; margin-bottom: var(--space-2); }
 .footer-grid h4 {
   color: var(--color-on-dark); text-transform: uppercase; letter-spacing: 1px; font-size: 1rem;
@@ -449,3 +450,120 @@ body:has(main > .page-hero:first-child) .site-header-solid .header-inner {
 @media (min-width: 720px) { .products-grid { grid-template-columns: repeat(2, 1fr); } }
 .product-card { border-left: 3px solid var(--color-green-line); padding: 8px 0 8px 20px; }
 .product-title { font-family: var(--font-heading); font-weight: var(--font-weight-bold); text-transform: uppercase; color: var(--color-navy); margin: 0 0 8px; }
+
+/* Produkty: belka kategorii przyklejona do góry podczas przewijania, półprzezroczysta */
+.product-jump {
+  position: sticky; top: 0; z-index: 5;
+  background: rgba(255,255,255,.6); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  box-shadow: 0 2px 10px rgba(0,0,0,.08); padding: 12px 0;
+}
+.product-jump-inner { display: flex; flex-wrap: wrap; gap: 10px; }
+.product-jump-link {
+  padding: 9px 20px; border-radius: var(--radius-pill);
+  border: 2px solid var(--color-green); background: transparent; color: var(--color-navy); text-decoration: none;
+  font-weight: 500; font-size: .95rem; white-space: nowrap;
+}
+.product-jump-link:hover, .product-jump-link:focus-visible, .product-jump-link.is-active { background: var(--color-green); color: var(--color-dark); }
+.product-section { scroll-margin-top: 76px; padding-top: 32px; padding-bottom: 16px; }
+.product-group-title { font-family: var(--font-heading); text-transform: uppercase; color: var(--color-navy); margin: 0 0 8px; }
+.product-group-intro { margin: 0 0 32px; color: var(--color-text); }
+.product-item {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+  border: 1px solid var(--color-green-line); border-radius: var(--radius-md);
+  margin-bottom: 24px; overflow: hidden;
+}
+.product-item-main { padding: 20px 28px; }
+.product-index { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--color-on-dark-muted, #777); }
+.product-name { font-family: var(--font-heading); font-size: 1.3rem; margin: 8px 0 14px; color: var(--color-navy); }
+.product-item-main p { margin: 0; text-align: left; }
+.product-specs { margin: 0; padding: 12px 28px; background: #f7f9f5; border-left: 1px solid var(--color-green-line); }
+.product-spec-row { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 9px 0; border-bottom: 1px solid #e3e8df; }
+.product-spec-row:last-child { border-bottom: 0; }
+.product-specs dt { color: var(--color-text); }
+.product-specs dd { margin: 0; font-weight: 500; color: var(--color-navy); }
+.product-specs dd ul { margin: 0; padding-left: 18px; font-weight: 500; }
+@media (max-width: 768px) {
+  .product-item { grid-template-columns: 1fr; }
+  .product-specs { border-left: 0; border-top: 1px solid var(--color-green-line); }
+  .product-spec-row { grid-template-columns: 1fr; gap: 4px; }
+  .product-item-main, .product-specs { padding: 20px; }
+}
+/* Nagłówek przyklejony u góry na każdej stronie po zacznięciu przewijania (klasa is-stuck, ustawiana w Header.jsx).
+   Tło jak baner: ciemne z delikatną zieloną kratką. Selektory z html body przebijają reguły banera. */
+html body .site-header.is-stuck,
+html body .site-header.site-header-solid.is-stuck {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+  background-color: rgba(21,27,32,.82);
+  background-image:
+    repeating-linear-gradient(45deg, rgba(106,191,75,.08) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(-45deg, rgba(106,191,75,.08) 0 1px, transparent 1px 48px);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+/* Miękkie przejście na dolnej krawędzi: rozmyty pasek, który zanika w dół */
+html body .site-header.is-stuck::after,
+html body .site-header.site-header-solid.is-stuck::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 14px; pointer-events: none;
+  background: linear-gradient(rgba(21,27,32,.35), transparent);
+  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+  -webkit-mask-image: linear-gradient(#000, transparent); mask-image: linear-gradient(#000, transparent);
+}
+html body .site-header.is-stuck .header-inner,
+html body .site-header.site-header-solid.is-stuck .header-inner { position: static; height: var(--header-h); }
+body:has(.product-jump) .product-jump { top: var(--header-h); }
+body:has(.product-jump) .product-section { scroll-margin-top: calc(var(--header-h) + 64px); }
+
+/* Podstrona Doradztwo */
+.consult-intro-grid { display: grid; grid-template-columns: 1fr; gap: 48px; align-items: center; }
+@media (min-width: 900px) { .consult-intro-grid { grid-template-columns: 1.05fr 1fr; gap: 64px; } }
+.consult-intro-text p { color: var(--color-text); line-height: 1.7; margin: 0 0 16px; }
+.consult-photo {
+  width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-md);
+  box-shadow: 0 18px 40px rgba(21,27,32,.18);
+}
+.consult-cards {
+  list-style: none; margin: 40px 0 0; padding: 0;
+  display: grid; grid-template-columns: 1fr; gap: 20px;
+}
+@media (min-width: 640px) { .consult-cards { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .consult-cards { grid-template-columns: repeat(4, 1fr); } }
+.consult-card {
+  background: #fff; border-radius: var(--radius-md); padding: 28px 24px;
+  border-top: 3px solid var(--color-green-line);
+  box-shadow: 0 6px 20px rgba(21,27,32,.06);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.consult-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(21,27,32,.12); }
+.consult-card-icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 52px; height: 52px; border-radius: 50%;
+  background: rgba(106,191,75,.14); color: var(--color-green-line); margin-bottom: 18px;
+}
+.consult-card h3 { font-family: var(--font-heading); font-size: 1.1rem; color: var(--color-navy); margin: 0 0 10px; }
+.consult-card p { margin: 0; color: var(--color-text); font-size: .95rem; line-height: 1.6; }
+.consult-steps {
+  list-style: none; margin: 40px 0 0; padding: 0;
+  display: grid; grid-template-columns: 1fr; gap: 28px; counter-reset: none;
+}
+@media (min-width: 800px) { .consult-steps { grid-template-columns: repeat(4, 1fr); gap: 24px; position: relative; } }
+.consult-step { position: relative; text-align: left; }
+.consult-step-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 46px; height: 46px; border-radius: 50%;
+  background: var(--color-green-line); color: #fff; font-family: var(--font-heading); font-weight: 700; font-size: 1.1rem;
+  margin-bottom: 14px; box-shadow: 0 0 0 6px rgba(106,191,75,.15);
+}
+.consult-step h3 { font-family: var(--font-heading); font-size: 1.05rem; color: var(--color-navy); margin: 0 0 6px; }
+.consult-step p { margin: 0; color: var(--color-text); font-size: .95rem; line-height: 1.6; }
+.consult-cta-wrap { padding-top: 0; }
+.consult-cta {
+  text-align: center; padding: 56px 24px; border-radius: var(--radius-md);
+  background-color: var(--color-dark);
+  background-image:
+    repeating-linear-gradient(45deg, rgba(106,191,75,.07) 0 1px, transparent 1px 64px),
+    repeating-linear-gradient(-45deg, rgba(106,191,75,.07) 0 1px, transparent 1px 64px);
+  color: var(--color-on-dark);
+}
+.consult-cta h2 { font-family: var(--font-heading); color: #fff; margin: 0 0 10px; }
+.consult-cta p { color: var(--color-on-dark-muted); margin: 0 0 24px; }
+.section .consult-cta .btn { color: #fff; background: transparent; border-color: var(--color-green); }
+.section .consult-cta .btn:hover, .section .consult-cta .btn:focus-visible { background: var(--color-green); color: var(--color-dark); }
